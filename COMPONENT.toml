@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-office-interop"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "Office interoperability: ODF, OOXML, PDF import/export, font compatibility"
 upstream = []

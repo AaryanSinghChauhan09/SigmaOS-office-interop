@@ -1,30 +1,18 @@
-use office_interop::Component;
+use office_interop::{convert_document, detect_format, OfficeFormat};
 
 #[test]
-fn test_component_lifecycle_aaa() {
-    let mut c = Component::new();
-    assert!(!c.is_ready());
-    c.init().unwrap();
-    assert!(c.is_ready());
-}
+fn test_end_to_end_markdown_and_csv_interop_aaa() {
+    // Arrange
+    let src_fmt = detect_format("report.md").expect("md should be detected");
+    let md = "# Weekly Report\n\n- Build green\n- Zero stubs";
 
-#[test]
-fn test_run_requires_init_aaa() {
-    let c = Component::new();
-    assert!(c.run().is_err());
-}
+    // Act
+    let html = convert_document(md, src_fmt, OfficeFormat::Html).expect("conversion ok");
+    let plain = convert_document(&html, OfficeFormat::Html, OfficeFormat::PlainText)
+        .expect("strip tags ok");
 
-#[test]
-fn test_run_after_init_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    assert!(c.run().is_ok());
-}
-
-#[test]
-fn test_reset_then_run_fails_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    c.reset();
-    assert!(c.run().is_err());
+    // Assert
+    assert!(html.contains("<h1>Weekly Report</h1>"));
+    assert!(plain.contains("Weekly Report"));
+    assert!(plain.contains("Zero stubs"));
 }
