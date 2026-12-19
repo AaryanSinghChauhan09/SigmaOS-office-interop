@@ -1,6 +1,6 @@
 ---
 name: sigmaos-office-interop-maintenance
-description: Maintain SigmaOS-office-interop (system): Office interoperability: ODF, OOXML, PDF import/export, font compatibility
+description: "Maintain SigmaOS-office-interop (system): Office interoperability: ODF, OOXML, PDF import/export, font compatibility"
 ---
 
 # SigmaOS-office-interop Maintenance & Parity Skill
