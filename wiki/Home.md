@@ -1,11 +1,15 @@
 # SigmaOS-office-interop Wiki
 
-## Overview
-`SigmaOS-office-interop` provides zero-copy-inspired, offline format detection and conversion across `Markdown`, `Html`, `PlainText`, `Csv`, and `Tsv` for SigmaOS office and web suites.
+Welcome to the SigmaOS-office-interop documentation.
 
-## Build & Test (AAA)
-```sh
-cargo fmt --all -- --check
-cargo clippy --all-targets --all-features -- -D warnings
-cargo test
-```
+Office interoperability: ODF, OOXML, PDF import/export, font compatibility.
+
+## Pages
+
+- [office-interop_Wiki](office-interop_Wiki.md)
+
+## Quick links
+
+- [README](../README.md) — quick-start and usage
+- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
+- [STATUS.md](../STATUS.md) — component status and agent notes
