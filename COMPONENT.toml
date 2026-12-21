@@ -7,7 +7,7 @@ description = "Office interoperability: ODF, OOXML, PDF import/export, font comp
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-office-interop"]
 depends_on = []
 
 [maturity]
