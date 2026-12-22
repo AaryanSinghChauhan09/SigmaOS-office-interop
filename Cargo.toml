@@ -3,7 +3,7 @@ name = "SigmaOS-office-interop"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS office_interop component"
+description = "Office interoperability: ODF, OOXML, PDF import/export, font compatibility"
 
 [lib]
 name = "office_interop"
