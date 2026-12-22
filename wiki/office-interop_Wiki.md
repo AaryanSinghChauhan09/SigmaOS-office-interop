@@ -4,7 +4,7 @@ Office interoperability: ODF, OOXML, PDF import/export, font compatibility
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-office-interop`
 - **Maturity:** Implemented
 - **Language:** rust
 
